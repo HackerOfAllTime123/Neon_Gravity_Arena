@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Neon Gravity - Secret Edition</title>
+  <title>Neon Gravity 3D</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <canvas id="game"></canvas>
+  <div id="game"></div>
 
   <div id="menu" class="overlay">
     <div class="panel">
-      <h1>NEON GRAVITY</h1>
+      <h1>NEON GRAVITY 3D</h1>
       <p class="tagline">
         Collect energy orbs before time runs out.
         Avoid the black hole. Escape the hunter drone.
@@ -63,7 +63,8 @@
     <span id="musicLabel">♪ 1/6</span>
   </div>
 
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script src="game.js"></script>
   <script src="music.js"></script>
 </body>
-  </html>
+</html>
